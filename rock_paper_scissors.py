@@ -1,6 +1,6 @@
 import random
 print ("Welcome to the Rock, Paper, Scissors game:")
-f = input ("Press Enter to continue or type (Help) for the rules").lower() 
+f = input ("Press Enter to continue or type (Help) for the rules  l").lower() 
 if f == "help": 
     print("""      
      ********** RULES **********
@@ -42,7 +42,7 @@ if choose not in ["scissors","paper","rock"] :
 else:  
     ran = random. choice (["scissors","paper","rock"] ) 
     ch={"rock":rock,"paper":paper,"scissors":scissors} 
-    print(f"You chose;:") 
+    print(f"You chose:") 
     print (ch[choose]) 
     print(f"Computer chose:") 
     print (ch[ran]) 
