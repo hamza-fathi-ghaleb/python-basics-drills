@@ -12,6 +12,7 @@ A command-line Python script written during the OctuCode Python basics course to
 The user enters a nickname and channel focus (for example, `Hamzawiq` and `Writing`) and receives a formatted channel name suggestion along with the execution status[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span).
 
 ![YouTube Channel Name Generator execution output](01_youtube_channel_generator_output.jpg)
+ 
 
 
 ## Rock, Paper, Scissors ([rock_paper_scissors.py](rock_paper_scissors.py))
