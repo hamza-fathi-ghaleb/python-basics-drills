@@ -55,6 +55,20 @@ The player chooses the `red` door and opens the `Green` box to win the game and 
 
 ![Island Adventure execution output](04_island_adventure_output.jpg)
 
+## 5) Library & Wishlist Manager ([`05_library_manager.py`](05_library_manager.py))
+
+A command-line Python program written during the OctuCode Python basics course to practice lists (`append`, `remove`, membership checks with `in`), conditionals (`if`/`else`), string normalization (`.lower()`), and formatted output (`f-strings`).
+
+### How It Works
+- Builds a personal `library` list by collecting owned book titles and lowercasing inputs.
+- Builds a `Wishlist` (`Library_f`) for future books and allows optional skipping on extra entries.
+- Moves an acquired wishlist book into `library` (or reports if it is not in the wishlist) and handles donating an owned book from `library` with updated list printouts.
+
+### Gameplay & Output
+The user adds `emma` and `dune` to the library, adds `hamlet` to the wishlist, moves `hamlet` into the library (`[]` remaining in the wishlist), and donates `dune`, leaving `['emma', 'hamlet']` in the final library.
+
+![Library & Wishlist Manager execution output](05_library_manager_output.jpg)
+
 
 ## Rock, Paper, Scissors ([rock_paper_scissors.py](rock_paper_scissors.py))
 
