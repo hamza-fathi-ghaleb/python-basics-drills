@@ -12,12 +12,12 @@ print("""
    """) 
 
 print(" Welcome to my island!")
-print("There are two doors in front of you. 🚪 a red door and 🚪 a blue dor ")
+print("There are two doors in front of you. 🚪 a red door and 🚪 a blue door ")
 door = input("Which door do you want to open? red or blue? ").lower()
 if door =="blue":
     print(" Oops! You chose the crocodile door. 🐊 🐊 🐊\nGame over!")
 elif door =="red":
-    print("Great! now you entered entered a room.\nyou found three boxes: 🎁 white, 🎁 black, 🎁 green")
+    print("Great! now you entered a room.\nyou found three boxes: 🎁 white, 🎁 black, 🎁 green")
     box = input("Which box do you open? ").lower()
     if box =="white":
         print("Oops! You opened a box filled with snakes 🐍🐍🐍")
