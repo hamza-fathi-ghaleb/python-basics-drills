@@ -1,5 +1,6 @@
- print ("Welcome to the Rock, Paper, Scissors game:")
-f = input ("Press Enter to continue or type (Help) for the rules"). lower() 
+import random
+print ("Welcome to the Rock, Paper, Scissors game:")
+f = input ("Press Enter to continue or type (Help) for the rules").lower() 
 if f == "help": 
     print("""      
      ********** RULES **********
@@ -10,7 +11,7 @@ if f == "help":
             """ )      
 elif f !="" : 
     print ("Please follow the instructions. ") 
-choose = input ("Enter your choice (rock, paper, scissors):"). lower () 
+choose = input ("Enter your choice (rock, paper, scissors):").lower () 
 rock = '''
     _______
 ---'   ____)
@@ -35,12 +36,11 @@ scissors = '''
       (____)
 ---.__(___)
 '''
-menu =["scissors","paper","rock"] 
-if choose not in menu: 
+
+if choose not in ["scissors","paper","rock"] : 
     print ("Only (rock, paper, scissors) can be inserted. ") 
-else: 
-    import random 
-    ran = random. choice (menu) 
+else:  
+    ran = random. choice (["scissors","paper","rock"] ) 
     ch={"rock":rock,"paper":paper,"scissors":scissors} 
     print(f"You chose;:") 
     print (ch[choose]) 
