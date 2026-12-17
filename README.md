@@ -27,6 +27,19 @@ The user enters a duration in seconds (for example, `10000`) and receives the br
 
 ![Time Converter execution output](02_time_converter_output.jpg)
 
+## 3) Coin Guessing Game ([`03_coin_guessing_game.py`](03_coin_guessing_game.py))
+
+A command-line Python game written during the OctuCode Python basics course to practice `random` generation, conditional branching (`if`/`elif`/`else`), string casing (`.lower()`), and f-strings.
+
+### How It Works
+- Lets the player choose between `random.random()` and `random.randint(0, 1)` to toss a virtual coin.
+- Prompts the player to guess `heads` or `tails` and normalizes the input to lowercase.
+- Maps the random outcome to `heads` or `tails`, compares it with the player's guess, and prints a win or loss message (with an invalid-choice message if neither option `1` nor `2` is entered).
+
+### Gameplay & Output
+The player selects toss method `1`, guesses `heads`, and receives a loss message showing that the computer's coin toss result was `tails` along with the execution status.
+
+![Coin Guessing Game execution output](03_coin_guessing_game_output.jpg)
 
 
 ## Rock, Paper, Scissors ([rock_paper_scissors.py](rock_paper_scissors.py))
