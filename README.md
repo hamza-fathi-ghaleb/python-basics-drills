@@ -1,5 +1,5 @@
 # python-basics-drills 
-##1 YouTube Channel Name Generator ([`01_youtube_channel_generator.py`](01_youtube_channel_generator.py))
+## 1 YouTube Channel Name Generator ([`01_youtube_channel_generator.py`](01_youtube_channel_generator.py))
 
 A command-line Python script written during the OctuCode Python basics course to practice user input collection, variables, and string concatenation.
 
