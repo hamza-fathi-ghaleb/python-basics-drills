@@ -41,6 +41,20 @@ The player selects toss method `1`, guesses `heads`, and receives a loss message
 
 ![Coin Guessing Game execution output](03_coin_guessing_game_output.jpg)
 
+## 4) Island Adventure ([`04_island_adventure.py`](04_island_adventure.py))
+
+A command-line Python text-adventure game written during the OctuCode Python basics course to practice ASCII art, nested conditionals (`if`/`elif`/`else`), and string normalization (`.lower()`).
+
+### How It Works
+- Prints an ASCII art scene and a welcome message to the player's island.
+- Prompts the player to choose between a `red` or `blue` door (`blue` triggers a crocodile game-over branch; `red` leads to a room with `white`, `black`, and `green` boxes).
+- Evaluates the chosen box (`green` unlocks the treasure win message, while other choices lead to hazards or an invalid-choice message).
+
+### Gameplay & Output
+The player chooses the `red` door and opens the `Green` box to win the game and find the treasure.
+
+![Island Adventure execution output](04_island_adventure_output.jpg)
+
 
 ## Rock, Paper, Scissors ([rock_paper_scissors.py](rock_paper_scissors.py))
 
