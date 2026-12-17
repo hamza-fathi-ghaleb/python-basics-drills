@@ -1,5 +1,6 @@
 # python-basics-drills 
-## Rock, Paper, Scissors (CLI Game)
+
+## Rock, Paper, Scissors (`rock_paper_scissors.py`)
 
 A command-line Python game featuring ASCII hand art, an optional rules screen, random computer selection, and win/loss/draw evaluation.
 
