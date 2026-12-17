@@ -11,7 +11,20 @@ A command-line Python script written during the OctuCode Python basics course to
 ### Gameplay & Output
 The user enters a nickname and channel focus (for example, `Hamzawiq` and `Writing`) and receives a formatted channel name suggestion along with the execution status[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span).
 
+![YouTube Channel Name Generator execution output](## YouTube Channel Name Generator ([`01_youtube_channel_generator.py`](01_youtube_channel_generator.py))
+
+A command-line Python script written during the OctuCode Python basics course to practice user input collection, variables, and string concatenation.
+
+### How It Works
+- Displays a welcome message in the terminal.
+- Prompts the user to enter a `nickname` and the channel's `Purpose` (subject/topic).
+- Concatenates both inputs into a formatted channel name suggestion and prints the result.
+
+### Gameplay & Output
+The user enters a nickname and channel focus (for example, `Hamzawiq` and `Writing`) and receives a formatted channel name suggestion along with the execution status[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span).
+
 ![YouTube Channel Name Generator execution output](01_youtube_channel_generator_output.jpg)
+
  
 
 
