@@ -38,7 +38,8 @@ A command-line Python script written during the OctuCode Python basics course to
 - Converts both results back to strings and prints the area and total cost.
 
 ### Gameplay & Output
-The user enters `5` for length, `4` for width, and `10` for price per meter, receiving `The total area is: 20.0` and `Give the guy: $200.0` along with the execution status.
+The user enters 5 for length, 4 for width, and 20 for price per meter, receiving `The total area is: 20.0` and `Give the guy: $400.0` along with the execution status.
+
 
 ![Area & Cost Calculator execution output](03_area_cost_calculator_output.jpg)
 
