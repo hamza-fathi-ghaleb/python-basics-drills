@@ -1,4 +1,5 @@
-# python-basics-drills 
+# python-basics-drills
+
 ## 1) YouTube Channel Name Generator ([`01_youtube_channel_generator.py`](01_youtube_channel_generator.py))
 
 A command-line Python script written during the OctuCode Python basics course to practice user input collection, variables, and string concatenation.
@@ -9,11 +10,11 @@ A command-line Python script written during the OctuCode Python basics course to
 - Concatenates both inputs into a formatted channel name suggestion and prints the result.
 
 ### Gameplay & Output
-The user enters a nickname and channel focus (for example, `Hamzawiq` and `Writing`) and receives a formatted channel name suggestion along with the execution status
+The user enters a nickname and channel focus (for example, `Hamzawiq` and `Writing`) and receives a formatted channel name suggestion along with the execution status.
 
 ![YouTube Channel Name Generator execution output](01_youtube_channel_generator_output.jpg)
 
- ## 2) Time Converter ([`02_time_converter.py`](02_time_converter.py))
+## 2) Time Converter ([`02_time_converter.py`](02_time_converter.py))
 
 A command-line Python script written during the OctuCode Python basics course to practice type conversion, integer division (`//`), modulo (`%`), and string concatenation.
 
@@ -27,7 +28,35 @@ The user enters a duration in seconds (for example, `10000`) and receives the br
 
 ![Time Converter execution output](02_time_converter_output.jpg)
 
-## 3) Coin Guessing Game ([`03_coin_guessing_game.py`](03_coin_guessing_game.py))
+## 3) Area & Cost Calculator ([`03_area_cost_calculator.py`](03_area_cost_calculator.py))
+
+A command-line Python script written during the OctuCode Python basics course to practice `float` conversion, arithmetic multiplication, `str` conversion, and string concatenation.
+
+### How It Works
+- Prompts the user for length, width, and price per meter, then converts the inputs to floating-point numbers.
+- Computes total area (`length * width`) and total cost (`area * price_per_meter`).
+- Converts both results back to strings and prints the area and total cost.
+
+### Gameplay & Output
+The user enters `5` for length, `4` for width, and `10` for price per meter, receiving `The total area is: 20.0` and `Give the guy: $200.0` along with the execution status.
+
+![Area & Cost Calculator execution output](03_area_cost_calculator_output.jpg)
+
+## 4) Yemeni Card & Age Eligibility ([`04_yemeni_card_eligibility.py`](04_yemeni_card_eligibility.py))
+
+A command-line Python script written during the OctuCode Python basics course to practice nested conditionals (`if`/`elif`/`else`), string normalization (`.lower()`), and f-strings.
+
+### How It Works
+- Asks whether the user is Yemeni (`yes` or `no`) and normalizes the answer to lowercase.
+- When the answer is `yes`, checks if the user is above 18 to grant eligibility, show the age requirement, or report an unrecognized input.
+- Handles `no` responses and unexpected inputs with clear feedback messages.
+
+### Gameplay & Output
+The user answers eligibility questions step by step and receives the corresponding branch message based on nationality, age, and input validity.
+
+![Yemeni Card & Age Eligibility execution output](04_yemeni_card_eligibility_output.jpg)
+
+## 5) Coin Guessing Game ([`05_coin_guessing_game.py`](05_coin_guessing_game.py))
 
 A command-line Python game written during the OctuCode Python basics course to practice `random` generation, conditional branching (`if`/`elif`/`else`), string casing (`.lower()`), and f-strings.
 
@@ -39,9 +68,9 @@ A command-line Python game written during the OctuCode Python basics course to p
 ### Gameplay & Output
 The player selects toss method `1`, guesses `heads`, and receives a loss message showing that the computer's coin toss result was `tails` along with the execution status.
 
-![Coin Guessing Game execution output](03_coin_guessing_game_output.jpg)
+![Coin Guessing Game execution output](05_coin_guessing_game_output.jpg)
 
-## 4) Island Adventure ([`04_island_adventure.py`](04_island_adventure.py))
+## 6) Island Adventure ([`06_island_adventure.py`](06_island_adventure.py))
 
 A command-line Python text-adventure game written during the OctuCode Python basics course to practice ASCII art, nested conditionals (`if`/`elif`/`else`), and string normalization (`.lower()`).
 
@@ -53,9 +82,23 @@ A command-line Python text-adventure game written during the OctuCode Python bas
 ### Gameplay & Output
 The player chooses the `red` door and opens the `Green` box to win the game and find the treasure.
 
-![Island Adventure execution output](04_island_adventure_output.jpg)
+![Island Adventure execution output](06_island_adventure_output.jpg)
 
-## 5) Library & Wishlist Manager ([`05_library_manager.py`](05_library_manager.py))
+## 7) Whose Wallet? ([`07_whose_wallet.py`](07_whose_wallet.py))
+
+A command-line Python script written during the OctuCode Python basics course to practice `.split()`, `len()`, list indexing, `random.randint()`, and f-strings.
+
+### How It Works
+- Prompts the user to enter comma-separated names and splits them into a list.
+- Counts the participants with `len()`, picks a random index with `random.randint()`, and selects the corresponding name.
+- Prints the selected payer along with the participant count and chosen random index.
+
+### Gameplay & Output
+The user enters a comma-separated list of names and receives the randomly selected person to pay along with the index and count details.
+
+![Whose Wallet? execution output](07_whose_wallet_output.jpg)
+
+## 8) Library & Wishlist Manager ([`08_library_manager.py`](08_library_manager.py))
 
 A command-line Python program written during the OctuCode Python basics course to practice lists (`append`, `remove`, membership checks with `in`), conditionals (`if`/`else`), string normalization (`.lower()`), and formatted output (`f-strings`).
 
@@ -67,15 +110,32 @@ A command-line Python program written during the OctuCode Python basics course t
 ### Gameplay & Output
 The user adds `emma` and `dune` to the library, adds `hamlet` to the wishlist, moves `hamlet` into the library (`[]` remaining in the wishlist), and donates `dune`, leaving `['emma', 'hamlet']` in the final library.
 
-![Library & Wishlist Manager execution output](05_library_manager_output.jpg)
+![Library & Wishlist Manager execution output](08_library_manager_output.jpg)
 
+## 9) Place the Rabbit ([`09_place_the_rabbit.py`](09_place_the_rabbit.py))
 
-## Rock, Paper, Scissors ([rock_paper_scissors.py](rock_paper_scissors.py))
+A command-line Python script written during the OctuCode Python basics course to practice nested lists (3x3 grid), string index access, list `remove()` and `insert()`, and multiline f-string output.
+
+### How It Works
+- Initializes a 3x3 grid of clover emojis (`🍀`) and prints the three rows.
+- Reads a two-digit row-and-column input, converts both digits to zero-based indices (`- 1`), and places the rabbit (`🐇`) in the target cell.
+- Prints the updated 3x3 grid after placing the rabbit.
+
+### Gameplay & Output
+The user views the initial 3x3 grid, enters a row and column position, and sees the updated grid with the rabbit placed in the chosen spot.
+
+![Place the Rabbit execution output](09_place_the_rabbit_output.jpg)
+
+## 10) Rock, Paper, Scissors ([`10_rock_paper_scissors.py`](10_rock_paper_scissors.py))
 
 A command-line Python game featuring ASCII hand art, an optional rules screen, random computer selection, and win/loss/draw evaluation.
+
+### How It Works
+- Offers an optional rules/help prompt before starting the round.
+- Reads the player's choice (`rock`, `paper`, or `scissors`), normalizes it to lowercase, and selects the computer's choice randomly.
+- Displays ASCII hand art for both choices and prints the match outcome (draw, win, or loss).
 
 ### Gameplay & Output
 The player can request the rules before playing, enter a choice (`rock`, `paper`, or `scissors`), view the ASCII art for both the player and the computer, and see the match outcome.
 
-![Rock, Paper, Scissors execution output](Screenshot_20261217_140352_Chrome.jpg)
-
+![Rock, Paper, Scissors execution output](10_rock_paper_scissors_output.jpg)
