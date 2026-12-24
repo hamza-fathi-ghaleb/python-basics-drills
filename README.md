@@ -155,4 +155,18 @@ The user enters four tasks (`Writing the homework`, `Helping my father`, `Buying
 
 ![Daily Task Tracker execution output](11_daily_task_tracker_output.jpg)
 
+## 12) iShop Calculator ([`12_ishop_calculator.py`](12_ishop_calculator.py))
+
+A command-line Python script written during the OctuCode Python basics course to practice `for` loops with `range()`, `float` price inputs, parallel lists (`.append()`), conditional prompts (`.lower()`), and `sum()`.
+
+### How It Works
+- Welcomes the user to the `iShop calculator` and asks how many items are in the basket.
+- Loops through each item to collect its name and price, storing them in `items` and `price_of_items`.
+- Optionally displays the full list of basket items and calculates the total cost with `sum()`.
+
+### Gameplay & Output
+The user enters `4` items (`apples` at `$1`, `oranges` at `$0.5`, `book` at `$0.5`, and `chicken` at `$3`), views the full basket list, and sees the total cost of `5.0 $` along with the execution status.
+
+![iShop Calculator execution output](12_ishop_calculator_output.jpg)
+
 
