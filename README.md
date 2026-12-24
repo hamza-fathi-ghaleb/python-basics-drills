@@ -140,3 +140,19 @@ A command-line Python game featuring ASCII hand art, an optional rules screen, r
 The player can request the rules before playing, enter a choice (`rock`, `paper`, or `scissors`), view the ASCII art for both the player and the computer, and see the match outcome.
 
 ![Rock, Paper, Scissors execution output](10_rock_paper_scissors_output.jpg)
+
+## 11) Daily Task Tracker ([`11_daily_task_tracker.py`](11_daily_task_tracker.py))
+
+A command-line Python script written during the OctuCode Python basics course to practice `.split(", ")`, `for` loops, conditionals (`if`/`else`), list `.append()`, and multiline `f-string` summaries.
+
+### How It Works
+- Prompts the user to enter today's tasks separated by a comma and splits them into a list.
+- Iterates over each task, asks whether it is finished (`yes` or `no`), and appends it to either `success` or `ongoing`.
+- Optionally displays a formatted summary of completed and ongoing tasks.
+
+### Gameplay & Output
+The user enters four tasks (`Writing the homework`, `Helping my father`, `Buying household needs`, and `Learn a new skill in Python`), marks two as done and two as ongoing, and views the grouped progress report.
+
+![Daily Task Tracker execution output](11_daily_task_tracker_output.jpg)
+
+
